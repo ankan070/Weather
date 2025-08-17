@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="class-container">
+      <div class="card">
+        <!-- Search Bar -->
+        <div class="search">
+          <input type="text" placeholder="Enter a city name" />
+          <button><img src="images/search.png" alt="Search" /></button>
+        </div>
+
+        <!-- Search City Section -->
+        <section class="search-city section-search">
+          <img
+            class="img-search"
+            src="images/search-city.png"
+            alt="Search City"
+          />
+          <div>
+            <h1>Search City</h1>
+            <h4 class="regular-txt">
+              Find out the weather conditions of the city
+            </h4>
+          </div>
+        </section>
+
+        <!-- Not Found Section -->
+        <section class="not-found section-search hidden">
+          <img src="images/not-found.png" alt="Not Found" />
+          <div>
+            <h1>City Not Found</h1>
+            <h4 class="regular-txt">Please enter a valid city name</h4>
+          </div>
+        </section>
+
+        <!-- Weather Info -->
+        <div class="weather hidden">
+          <img src="images/clear.png" class="weather-icon" alt="Weather Icon" />
+          <h1 class="temp"></h1>
+          <h2 class="city"></h2>
+          <div class="details">
+            <div class="col">
+              <img src="images/humidity.png" alt="Humidity" />
+              <div>
+                <p class="humidity"></p>
+                <p>Humidity</p>
+              </div>
+            </div>
+            <div class="col">
+              <img src="images/wind.png" alt="Wind Speed" />
+              <div>
+                <p class="wind"></p>
+                <p>Wind Speed</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Forecast Section -->
+        <div class="forecast hidden "></div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
